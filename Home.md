@@ -36,3 +36,5 @@ Some initial directions
 - procedural generated https://www.reddit.com/r/Unity3D/comments/jqj68b/i_made_a_lizard_that_can_walk_on_stuff https://twitter.com/i/status/1176215560704708613 https://twitter.com/i/status/1161663878905901062 https://www.reddit.com/r/Unity3D/comments/fqabkx/i_tried_to_explain_procedural_animation_in_10/
 - https://blogs.unity3d.com/2019/05/14/introducing-the-animation-rigging-preview-package-for-unity-2019-1/
 - https://docs.unity3d.com/Packages/com.unity.kinematica@0.5/manual/index.html https://www.youtube.com/watch?v=TlIWPS2Wzac
+- https://www.youtube.com/watch?v=VMRpglAaw6k https://www.youtube.com/watch?v=KLjTU0yKS00 
+- https://www.youtube.com/watch?v=LNidsMesxSE
