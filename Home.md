@@ -23,6 +23,7 @@ Some initial directions
 
 ## Game Mechanics
 
+- the camera is in 3rd person action RPG & first person (will target VR)
 - it would be ideal for the entire content to be able to be extended and created dynamically by contributors / algorithms somehow, nothing static (even maps / areas / regions etc, will be known only from player input / exploration and a map / knowledge / system) guide sharing / selling between players)
 - inventing a language in which to spell (spell = spoken; or you can put shortcuts for words on the keys, or use the initials of the words); the more powerful the more words in incantation are needed
 - spells can be learned from books, from other users, from npc, from dungeons etc ... not from skilltree
