@@ -31,6 +31,7 @@ Some initial directions
 - advanced crafting system (combination of fluids / physical substances / materials, fluid dynamics, properties, chemical reactions, tempering, refining, etc.), building construction, farming, trade, diplomacy, etc .; https://youtu.be/i4KWiq3guRU
 - players are free to build, ally and organize as they please; there may be fights / wars between different factions of players etc
 - RPG mechanics: inventory, quests, dialogue etc
+- weapons can brake / walls can break / earth-terrain can brake (from an explosion for example) or with a pickaxe
 
 ## Animations
 
