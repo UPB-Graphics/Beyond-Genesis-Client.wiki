@@ -45,4 +45,4 @@ Some initial directions
 - openworld maps
 - dungeon instancing
 - private arenas (battle or collab) 
-- can host / extend / maintain your own server
+- can host / extend / maintain your own server - need a way to transfer/convert account
