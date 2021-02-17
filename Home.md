@@ -39,3 +39,9 @@ Some initial directions
 - https://docs.unity3d.com/Packages/com.unity.kinematica@0.5/manual/index.html https://www.youtube.com/watch?v=TlIWPS2Wzac
 - https://www.youtube.com/watch?v=VMRpglAaw6k https://www.youtube.com/watch?v=KLjTU0yKS00 
 - https://www.youtube.com/watch?v=LNidsMesxSE
+
+## Multiplayer
+
+- openworld maps
+- dungeon instancing
+- private arenas (battle or collab) 
