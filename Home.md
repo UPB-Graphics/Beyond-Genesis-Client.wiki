@@ -30,8 +30,9 @@ Some initial directions
 - new spells could be formed procedurally
 - advanced crafting system (combination of fluids / physical substances / materials, fluid dynamics, properties, chemical reactions, tempering, refining, etc.), building construction, farming, trade, diplomacy, etc .; https://youtu.be/i4KWiq3guRU
 - players are free to build, ally and organize as they please; there may be fights / wars between different factions of players etc
-- RPG mechanics: inventory, quests, dialogue etc
+- RPG mechanics: inventory (weight limit, magic bags etc), quests, dialogue etc
 - weapons can brake / walls can break / earth-terrain can brake (from an explosion for example) or with a pickaxe
+- damage can differ depending on the enemy vulnerability points (elements, zone - throat, legs, etc; examples: cut it's leg and he will lose movement, cut his throat and do critical damage and damage over time; enemies/fighting in water will be weaker to lightning)
 
 ## Animations
 
