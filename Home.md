@@ -1,5 +1,7 @@
 Welcome to the Beyond-Genesis-Client wiki!
 
+Beyond Genesis is a MMORPG game open Project developed mainly by teachers and students in UPB (but anyone is welcome) aimed to be completely procedurally generated (including chracters, animations, environment etc.).
+
 Some initial directions
 
 ## World Environment
